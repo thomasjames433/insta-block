@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">InstaBlock</string>
-    <string name="status_active">System Active — Installation Restriction Enforced.</string>
+    <string name="status_active">System Active — Instagram will be closed immediately if opened.</string>
     <string name="status_setup_required">Setup Required</string>
     <string name="device_admin_explanation">InstaBlock requires Device Administrator privileges to prevent unauthorized removal of this enforcement app.</string>
-    <string name="toast_blocked">Instagram installation is permanently restricted on this device.</string>
-    <string name="accessibility_service_description">Monitors the Google Play Store to prevent Instagram installation. This service does not collect or transmit any data.</string>
+    <string name="toast_blocked">Instagram was closed.</string>
+    <string name="accessibility_service_description">Detects when Instagram is opened and closes it immediately. This service only checks which app is in the foreground — it does not read or scan any screen content.</string>
     <string name="admin_disabled_warning">Warning: Disabling device admin will remove installation protection.</string>
 </resources>

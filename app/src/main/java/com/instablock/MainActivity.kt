@@ -20,10 +20,8 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
-import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
@@ -248,7 +246,7 @@ fun MainScreen() {
                         text = if (allActive)
                             context.getString(R.string.status_active)
                         else
-                            "Grant the required permissions to activate enforcement.",
+                            "Grant the required permissions to start blocking Instagram.",
                         style = MaterialTheme.typography.bodyLarge,
                         color = TextSecondary,
                         textAlign = TextAlign.Center,
@@ -279,6 +277,17 @@ fun MainScreen() {
                     textAlign = TextAlign.Center
                 )
             }
+
+            Spacer(modifier = Modifier.height(48.dp))
+
+            // Removal notice
+            Text(
+                text = "To remove: connect to PC via USB and use ADB.",
+                style = MaterialTheme.typography.bodySmall,
+                color = TextSecondary.copy(alpha = 0.25f),
+                fontSize = 11.sp,
+                textAlign = TextAlign.Center
+            )
         }
     }
 }
